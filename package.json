@@ -1,0 +1,23 @@
+{
+  "name": "jagruti-digital",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "prebuild": "node -e \"require('fs').rmSync('.next-build',{recursive:true,force:true})\"",
+    "build": "next build && node scripts/copy-out.mjs",
+    "preview": "next build && serve out -l 3000",
+    "start": "serve out -l 3000"
+  },
+  "dependencies": {
+    "next": "15.5.4",
+    "react": "19.1.1",
+    "react-dom": "19.1.1"
+  },
+  "engines": {
+    "node": ">=18.18"
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
