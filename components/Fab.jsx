@@ -19,7 +19,7 @@ export default function Fab() {
   }, [open]);
   const items = [
     ['wa', 'WhatsApp', wa('Hi, I want to know more about your services'), true],
-    ['call', 'Call ' + SITE.phoneShow, 'tel:' + SITE.phone],
+    ['call', 'Call now', 'tel:' + SITE.phone],
     ['mail', 'Email us', gmail(), true],
     ...(SITE.social.instagram ? [['ig', 'Instagram', 'https://www.instagram.com/' + SITE.social.instagram + '/', true]] : [])
   ];

@@ -18,7 +18,7 @@ export const metadata = {
   keywords: ['website development company India', 'website design Maharashtra', 'business website ₹15000', 'affordable website design India', 'AI chatbot development India', 'WhatsApp chatbot for business', 'AI voice agent India', 'AI automation for small business', 'SEO services India', 'AEO and GEO optimization', 'website for small business', 'DigiNova'],
   ...(SITE.gscVerify ? { verification: { google: SITE.gscVerify } } : {}),
   metadataBase: new URL(SITE.url),
-  title: { default: 'Website Development ₹15,000 with Deployment | AI Chatbots and Voice Agents | DigiNova', template: '%s | DigiNova' },
+  title: { default: 'DigiNova | Websites Live in 3 Days from ₹15,000 + AI Chat & Voice Agents', template: '%s | DigiNova' },
   description: 'Business website with domain, SSL, hosting and SEO for ₹15,000, live in 3 days. AI chatbots, voice agents and automation. 3+ years serving clients in India, UK and US.',
   alternates: { canonical: '/' },
   robots: { index: true, follow: true, 'max-image-preview': 'large' },

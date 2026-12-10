@@ -68,8 +68,7 @@ export function PricingBlock({ zone = true }) {
           <div>
             <h3 style={{ fontSize: 26 }}>Business website with deployment</h3>
             <div className="price-tag"><span className="now">₹15,000</span><s>₹25,000</s><span className="off">40% off</span></div>
-            <p className="sub">50% to start, 50% before going live. UPI or bank transfer.</p>
-            <div className="row"><Link className="btn" href="/contact">Book this package</Link><a className="btn ghost" href={'tel:' + SITE.phone}>Call 77108 95141</a></div>
+            <div className="row"><Link className="btn" href="/contact">Book this package</Link><a className="btn ghost" href={'tel:' + SITE.phone}>Call now</a></div>
           </div>
           <ul className="ticks stagger rv">{TICKS.map((t) => <li key={t}>{t}</li>)}</ul>
         </div>
@@ -99,7 +98,7 @@ export function WorkBlock({ limit, more = false, carousel = false }) {
         <h2 id="h-work" className="rv">3+ years building for clients in <span className="hl">India, UK and US</span></h2>
         <p className="rv sub">A few recent projects from many websites, apps and AI agents we have delivered. Open any of them to see the quality you get.</p>
         {carousel ? <WorkCarousel /> : <Showcase limit={limit} />}
-        {more && <div className="row" style={{ marginTop: 22 }}><Link className="btn ghost" href="/work">See all projects</Link></div>}
+        {more && <div className="row see-all"><Link className="btn" href="/work">See all projects →</Link></div>}
       </div>
     </section>
   );
@@ -150,7 +149,7 @@ export function ContactBlock() {
           <h2 id="h-contact">Tell us about your business</h2>
           <p className="sub">Get a free consultation and a fixed quote within one working day.</p>
           <ul className="facts">
-            <li><b>Phone</b><a href={'tel:' + SITE.phone}>{SITE.phoneShow}</a><CopyButton text={SITE.phone} /></li>
+            <li><b>Phone</b><a href={'tel:' + SITE.phone}>Tap to call us</a></li>
             <li><b>Email</b><a href={gmail()} target="_blank" rel="noopener">{SITE.email}</a><CopyButton text={SITE.email} /></li>
             <li><b>WhatsApp</b><a href={wa()} rel="noopener">Chat on WhatsApp</a></li>
             <li><b>Hours</b>Monday to Saturday, 10 am to 7 pm IST</li>

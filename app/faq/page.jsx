@@ -9,7 +9,7 @@ export const metadata = {
 export default function Page() {
   return (
     <main id="main">
-      <PageHero crumb="FAQ" title={FAQ.length + ' answers before you'} accent="start" lede="Cannot find your question? Call or WhatsApp us on 77108 95141." />
+      <PageHero crumb="FAQ" title={FAQ.length + ' answers before you'} accent="start" lede="Cannot find your question? Tap Call or WhatsApp and we will reply fast." />
       <FaqBlock title="Frequently asked questions" schema />
       <CtaBand />
     </main>

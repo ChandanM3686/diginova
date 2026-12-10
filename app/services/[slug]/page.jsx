@@ -34,7 +34,7 @@ export default async function Page({ params }) {
           <h1 className="rv">{s.h1} <span className="hl">{s.area}</span></h1>
           <p className="lede rv">{s.lede}</p>
           <div className="svc-meta rv"><span><b>Price</b>{s.price}</span><span><b>Timeline</b>{s.time}</span><span><b>Experience</b>3+ years, India, UK, US</span></div>
-          <div className="row rv"><a className="btn" href="#contact">Get a free estimate</a><a className="btn ghost" href={'tel:' + SITE.phone}>Call {SITE.phoneShow}</a><a className="btn ghost" href={wa('Hi, I am interested in ' + s.name)} rel="noopener">WhatsApp</a></div>
+          <div className="row rv"><a className="btn" href="#contact">Get a free estimate</a><a className="btn ghost" href={'tel:' + SITE.phone}>Call now</a><a className="btn ghost" href={wa('Hi, I am interested in ' + s.name)} rel="noopener">WhatsApp</a></div>
         </div><figure className="ph2-img rv"><img src={IMG[s.slug] || '/img/team.webp'} alt={s.name} width="1200" height="800" /></figure></div>
       </section>
 
@@ -105,7 +105,7 @@ export default async function Page({ params }) {
       <section className="band tight" aria-labelledby="h-help">
         <div className="wrap help rv">
           <div><h2 id="h-help">Talk to a real person</h2><p className="sub">No bots on this line. Call or WhatsApp Monday to Saturday, 10 am to 7 pm IST.</p></div>
-          <div className="row"><a className="btn" href={'tel:' + SITE.phone}>Call {SITE.phoneShow}</a><a className="btn ghost" href={wa('Hi, I have a question about ' + s.name)} rel="noopener">WhatsApp</a></div>
+          <div className="row"><a className="btn" href={'tel:' + SITE.phone}>Call now</a><a className="btn ghost" href={wa('Hi, I have a question about ' + s.name)} rel="noopener">WhatsApp</a></div>
         </div>
       </section>
 

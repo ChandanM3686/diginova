@@ -1,7 +1,7 @@
 import { PageHero } from '@/components/Sections';
 export const metadata = {
   title: 'Contact DigiNova: Free Website and AI Chatbot Consultation',
-  description: 'Answer 5 quick questions and get a fixed quote for your website, AI chatbot or voice agent on WhatsApp within one working day. Call +91 77108 95141.',
+  description: 'Answer 5 quick questions and get a fixed quote for your website, AI chatbot or voice agent on WhatsApp within one working day.',
   alternates: { canonical: '/contact' },
   openGraph: { url: '/contact', images: ['/og-image.png'] }
 };
