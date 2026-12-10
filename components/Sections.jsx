@@ -68,7 +68,7 @@ export function PricingBlock({ zone = true }) {
           <div>
             <h3 style={{ fontSize: 26 }}>Business website with deployment</h3>
             <div className="price-tag"><span className="now">₹15,000</span><s>₹25,000</s><span className="off">40% off</span></div>
-            <ul className="plan-perks"><li>⚡ Live in 3 days</li><li>🔒 Free SSL &amp; domain setup</li><li>🛠️ 30 days free support</li><li>📈 SEO ready from day one</li></ul>
+            <ul className="plan-perks"><li>Live in 3 days</li><li>Free SSL &amp; domain setup</li><li>30 days free support</li><li>SEO ready from day one</li></ul>
             <div className="row"><Link className="btn" href="/contact">Book this package</Link><a className="btn ghost" href={'tel:' + SITE.phone}>Call now</a></div>
           </div>
           <ul className="ticks stagger rv">{TICKS.map((t) => <li key={t}>{t}</li>)}</ul>

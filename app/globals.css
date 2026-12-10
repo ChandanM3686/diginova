@@ -1499,3 +1499,5 @@ header nav a,header .btn{white-space:nowrap!important}
 .st2-band{padding-top:clamp(12px,1.5vw,24px)!important}
 .hero{align-items:center!important}
 .hero>div:first-child{padding-top:0}
+.plan-perks li{display:flex;align-items:center;gap:10px;padding:10px 14px!important}
+.plan-perks li::before{content:"";width:8px;height:8px;border-radius:50%;background:#5eead4;box-shadow:0 0 0 4px rgba(94,234,212,.2);flex:none}
