@@ -7,7 +7,7 @@ export const metadata = {
 };
 const VALUES = [
   ['Clear prices', 'You know the full cost before we start. No surprise invoices.'],
-  ['You own everything', 'Domain, code, content and logins are yours after the final payment.'],
+  ['You own everything', 'Code, content and logins are yours after the final payment.'],
   ['Built for phones', 'Most of your customers visit on mobile, so we design for it first.'],
   ['Honest about AI', 'We tell you where AI helps and where a human is still better.']
 ];

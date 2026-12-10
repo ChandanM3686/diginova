@@ -1,16 +1,16 @@
 # DigiNova
 
-> Web design and AI studio in Maharashtra, India, freelancing for 3+ years (since 2023) for clients in India, the UK and the US. Builds business websites with deployment for ₹15,000 (usual price ₹25,000), AI chatbots, AI voice agents (Hindi, Marathi, English), AI automation and SEO/AEO/GEO. Websites go live in 3 working days.
+> Web design and AI studio in Maharashtra, India, freelancing for 3+ years (since 2023) for clients in India, the UK and the US. Builds business websites for ₹15,000 (usual price ₹25,000), AI chatbots, AI voice agents (Hindi, Marathi, English), AI automation and SEO/AEO/GEO. Websites go live in 3 working days.
 
 Contact: +91 77108 95141, jagrutibawiskar29@gmail.com, WhatsApp https://wa.me/917710895141
 
 ## Services
-- [Business website development](https://diginova.co.in/services/website-development): 8-page website, domain, SSL, hosting, SEO, ₹15,000, 3 working days
+- [Business website development](https://diginova.co.in/services/website-development): 8-page website, SEO, ₹15,000, 3 working days
 - [AI chatbot for website and WhatsApp](https://diginova.co.in/services/ai-chatbot): trained on your FAQs and prices, captures leads 24/7
 - [AI voice agent](https://diginova.co.in/services/ai-voice-agent): answers calls, books appointments, Hindi, Marathi, English
 - [AI agents and automation](https://diginova.co.in/services/ai-automation): lead follow-up, CRM and sheet updates, reports
 - [SEO, AEO and GEO](https://diginova.co.in/services/seo): Google, AI Overviews, ChatGPT and Perplexity visibility
-- [Deployment and care](https://diginova.co.in/services/deployment-and-care): hosting, SSL, security, legal pages
+- [Website redesign](https://diginova.co.in/services/website-redesign): modern redesign of old or slow websites, SEO kept
 
 ## Main pages
 - [Home](https://diginova.co.in/)
@@ -32,8 +32,8 @@ Contact: +91 77108 95141, jagrutibawiskar29@gmail.com, WhatsApp https://wa.me/91
 - [SEO, AEO and GEO explained](https://diginova.co.in/blog/seo-aeo-geo-explained): how to show up on Google and ChatGPT
 
 ## Key facts
-- Website package ₹15,000: up to 8 pages, responsive, domain connection, SSL, hosting setup, SEO, analytics, legal pages, 2 change rounds, 30 days support
-- Payment: 50% advance, 50% before launch, UPI or bank transfer
-- Client owns domain, code and content after final payment
+- Website package ₹15,000: up to 8 pages, responsive, custom design, SEO, analytics, legal pages, 2 change rounds, 30 days support
+- Payment: UPI or bank transfer
+- Client owns code and content after final payment
 - Experience: 3+ years freelancing, clients in India, UK and US
 - Selected projects: neurova.tech, neurovapeople.com, collection.datacleansing.tech, cegura.com, astroveda.co.in

@@ -21,15 +21,15 @@ export const metadata = {
   ...(SITE.gscVerify ? { verification: { google: SITE.gscVerify } } : {}),
   metadataBase: new URL(SITE.url),
   title: { default: 'DigiNova | Websites Live in 3 Days from ₹15,000 + AI Chat & Voice Agents', template: '%s | DigiNova' },
-  description: 'Business website with domain, SSL, hosting and SEO for ₹15,000, live in 3 days. AI chatbots, voice agents and automation. 3+ years serving clients in India, UK and US.',
+  description: 'Business website with SEO for ₹15,000, live in 3 days. AI chatbots, voice agents and automation. 3+ years serving clients in India, UK and US.',
   alternates: { canonical: '/' },
   robots: { index: true, follow: true, 'max-image-preview': 'large' },
   icons: { icon: '/favicon.png', apple: '/apple-touch-icon.png' },
   openGraph: {
     type: 'website', siteName: SITE.name, locale: 'en_IN',
-    title: 'Business website with deployment for ₹15,000 | DigiNova',
+    title: 'Business website for ₹15,000, live in 3 days | DigiNova',
     description: 'Websites, AI chatbots and AI voice agents for Indian businesses. Live in 3 days.',
-    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'DigiNova: business website with deployment for ₹15,000' }]
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'DigiNova: business website for ₹15,000' }]
   },
   twitter: { card: 'summary_large_image' }
 };

@@ -7,7 +7,7 @@ export const SERVICES = [
   { t: "AI voice agents", d: "A voice assistant that picks up calls, answers common questions, books appointments and sends you a summary. Works in Hindi, Marathi and English.", icon: <><rect x="16" y="4" width="12" height="22" rx="6" /><path d="M9 20a13 13 0 0 0 26 0M22 33v7" /></>, hue: 262, href: "/services/ai-voice-agent", img: "/img/biz.webp", more: ["Answers calls 24/7, no missed customers","Books appointments into your calendar","Hindi, Marathi and English voices","Call summary sent to WhatsApp or email"] },
   { t: "AI agents and automation", d: "Agents that follow up with leads, update your sheet or CRM, draft email replies and send daily reports, so repeat work runs on its own.", icon: <><circle cx="10" cy="22" r="5" /><circle cx="34" cy="10" r="5" /><circle cx="34" cy="34" r="5" /><path d="m15 20 14-8M15 24l14 8" /></>, hue: 170, href: "/services/ai-automation", img: "/img/team.webp", more: ["Auto follow up with new leads","Updates Google Sheets or your CRM","Drafts email and WhatsApp replies","Daily report of leads and calls"] },
   { t: "SEO, AEO and GEO", d: "Clean structure, schema markup and clear answers so you show up on Google, in AI Overviews and in tools like ChatGPT and Perplexity.", icon: <><circle cx="19" cy="19" r="12" /><path d="m28 28 11 11M13 21l4 4 8-9" /></>, hue: 30, href: "/services/seo", img: "/img/hero.webp", more: ["Titles, descriptions, schema and sitemap","Google Search Console and Bing setup","FAQ content written for AI answers","llms.txt and AI crawler access"] },
-  { t: "Deployment and care", d: "Hosting setup, domain connection, SSL, backups and a privacy policy, terms and cookie banner, so your site is safe and legally ready on day one.", icon: <><path d="M22 4 6 10v11c0 9 7 16 16 19 9-3 16-10 16-19V10z" /><path d="m15 22 5 5 9-10" /></>, hue: 140, href: "/services/deployment-and-care", img: "/img/space.webp", more: ["Domain connection and free SSL","Hosting setup with security headers","Privacy, terms, refund and cookie pages","30 days of support after launch"] },
+  { t: "Website redesign", d: "Turn an old, slow or outdated website into a modern, mobile-first site that brings calls and enquiries, without losing your Google rankings.", icon: <><rect x="6" y="8" width="32" height="24" rx="3" /><path d="M6 15h32M16 38h12M22 32v6" /></>, hue: 140, href: "/services/website-redesign", img: "/img/space.webp", more: ["Modern design for every page","Faster pages on every phone","Existing SEO kept with redirects","30 days of support after launch"] },
 ];
 export const TICKS = ['Up to 8 pages, custom design', 'Mobile and tablet responsive', 'Contact form with spam protection', 'WhatsApp and click to call', 'Google Maps and Search Console', 'Google Analytics and event tracking', 'On-page SEO, sitemap, schema', 'Privacy, terms, refund and cookie pages', 'Speed optimised, compressed images', '2 rounds of changes, 30 days support'];
 export const ADDONS = [
@@ -20,7 +20,7 @@ export const STEPS = [
   ['Day 0', 'Free consultation', 'We understand your business, customers and goals on a call or WhatsApp, and share a fixed plan.'],
   ['Day 1', 'Design', 'You see the homepage design first. We refine it with you before building the rest.'],
   ['Day 2', 'Build and content', 'All pages, forms, SEO, analytics and legal pages are built and tested on mobile and desktop.'],
-  ['Day 3', 'Launch', 'We connect your domain, switch on HTTPS, submit the sitemap to Google and hand over every login.']
+  ['Day 3', 'Launch', 'We go live, submit the sitemap to Google and hand over every login.']
 ];
 
 const ORG = SITE.url + '/#org';
@@ -32,7 +32,7 @@ export const SCHEMA = {
       address: { '@type': 'PostalAddress', addressRegion: 'Maharashtra', addressCountry: 'IN' },
       knowsAbout: ['Website development', 'SEO', 'Answer engine optimization', 'Generative engine optimization', 'AI chatbots', 'AI voice agents', 'Business automation'],
       hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Services', itemListElement: [
-        { '@type': 'Offer', name: 'Business website with deployment', price: '15000', priceCurrency: 'INR', itemOffered: { '@type': 'Service', name: 'Business website development', description: TICKS.join(', ') } },
+        { '@type': 'Offer', name: 'Business website', price: '15000', priceCurrency: 'INR', itemOffered: { '@type': 'Service', name: 'Business website development', description: TICKS.join(', ') } },
         ...['AI chatbot development', 'AI voice agent development', 'AI agents and workflow automation'].map((name) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name } }))] } },
     { '@type': 'WebSite', '@id': SITE.url + '/#site', url: SITE.url + '/', name: SITE.name, publisher: { '@id': ORG }, inLanguage: 'en-IN' },
     { '@type': 'FAQPage', mainEntity: FAQ.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }

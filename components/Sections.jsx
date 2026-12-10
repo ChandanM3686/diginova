@@ -37,7 +37,7 @@ export function Stats() {
   };
   const items = [
     ['clock', <RollingNumber key="a" value="3" />, 'days', 'From brief to a live website'],
-    ['tag', <RollingNumber key="b" value="15,000" prefix="₹" />, 'fixed price', 'Complete website with deployment'],
+    ['tag', <RollingNumber key="b" value="15,000" prefix="₹" />, 'fixed price', 'Complete 8-page website'],
     ['globe', <RollingNumber key="c" value="3" suffix="+" />, 'years', 'Freelancing for clients in India, UK and US'],
     ['bot', <RollingNumber key="d" value="24" suffix="/7" />, 'always on', 'AI agents answering your customers']
   ];
@@ -63,10 +63,10 @@ export function PricingBlock({ zone = true }) {
     <section className={'band' + (zone ? ' zone' : '')} id="pricing" aria-labelledby="h-price">
       <div className="wrap">
         <h2 id="h-price" className="rv">₹15,000 for a complete <span className="hl">8-page website</span></h2>
-        <p className="rv sub">No hidden charges. Domain and hosting renewals are billed by the provider in your name, so you stay in control.</p>
+        <p className="rv sub">No hidden charges. One fixed price for design, build and SEO, so you know exactly what you pay.</p>
         <div className="plan rv">
           <div>
-            <h3 style={{ fontSize: 26 }}>Business website with deployment</h3>
+            <h3 style={{ fontSize: 26 }}>Business website, ready in 3 days</h3>
             <div className="price-tag"><span className="now">₹15,000</span><s>₹25,000</s><span className="off">40% off</span></div>
             <ul className="plan-perks"><li>Live in 3 days</li><li>Custom design</li><li>30 days free support</li><li>SEO ready from day one</li></ul>
             <div className="row"><Link className="btn" href="/contact">Book this package</Link><a className="btn ghost" href={'tel:' + SITE.phone}>Call now</a></div>

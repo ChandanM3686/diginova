@@ -13,7 +13,7 @@ export async function generateMetadata({ params }) {
   return { title: s.title, description: s.desc, alternates: { canonical: '/services/' + s.slug }, openGraph: { title: s.title, description: s.desc, url: '/services/' + s.slug } };
 }
 
-const IMG = { 'website-development': '/img/laptop.webp', 'ai-chatbot': '/img/work.webp', 'ai-voice-agent': '/img/biz.webp', 'ai-automation': '/img/team.webp', seo: '/img/hero.webp', 'deployment-and-care': '/img/space.webp' };
+const IMG = { 'website-development': '/img/laptop.webp', 'ai-chatbot': '/img/work.webp', 'ai-voice-agent': '/img/biz.webp', 'ai-automation': '/img/team.webp', seo: '/img/hero.webp', 'website-redesign': '/img/space.webp' };
 export default async function Page({ params }) {
   const s = findService((await params).slug); if (!s) notFound();
   const work = WORK.filter((w) => s.work.includes(w.n));
