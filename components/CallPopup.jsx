@@ -19,7 +19,6 @@ export default function CallPopup() {
         <button className="cp-x" onClick={() => setOpen(false)} aria-label="Close">×</button>
         <small>Call us</small>
         <b className="cp-num">{SITE.phoneShow}</b>
-        <span className="cp-note">Mon to Sat, 10 am to 7 pm</span>
         <div className="cp-row">
           <a className="btn" data-dial="1" href={'tel:' + SITE.phone}>Call now</a>
           <button className="btn ghost" onClick={copy}>{copied ? 'Copied' : 'Copy number'}</button>
