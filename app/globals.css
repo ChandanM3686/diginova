@@ -1495,3 +1495,7 @@ header nav a,header .btn{white-space:nowrap!important}
 @media(max-width:480px){.plan-perks{grid-template-columns:minmax(0,1fr)}}
 .hero{align-items:start!important}
 .hero>div:first-child{padding-top:clamp(8px,2vw,32px)}
+.hero-band{padding-bottom:clamp(16px,2vw,28px)!important}
+.st2-band{padding-top:clamp(12px,1.5vw,24px)!important}
+.hero{align-items:center!important}
+.hero>div:first-child{padding-top:0}
