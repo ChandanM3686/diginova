@@ -7,6 +7,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import Fab from '@/components/Fab';
 import CookieBanner from '@/components/CookieBanner';
+import CallPopup from '@/components/CallPopup';
 import SearchDialog from '@/components/SearchDialog';
 import SiteEffects from '@/components/SiteEffects';
 import Background3D from '@/components/Background3D';
@@ -51,6 +52,7 @@ export default function RootLayout({ children }) {
         <Footer />
         <Fab />
         <CookieBanner />
+        <CallPopup />
         <SearchDialog />
       </body>
     </html>
