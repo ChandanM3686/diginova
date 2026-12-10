@@ -1510,3 +1510,7 @@ header nav a,header .btn{white-space:nowrap!important}
 .cp-row{display:flex;gap:10px;margin-top:20px}.cp-row .btn{flex:1}
 .cp-x{position:absolute;right:10px;top:8px;border:0;background:none;font-size:26px;line-height:1;cursor:pointer;color:var(--soft)}
 @keyframes cpf{from{opacity:0}}@keyframes cpu{from{opacity:0;transform:translateY(20px) scale(.96)}}
+/* v38: pricing ticks alignment */
+.plan .ticks{display:grid!important;columns:auto!important;align-content:center}
+.plan .ticks li{display:block;padding:0 0 0 32px!important;min-height:22px}
+.plan .ticks li::before{top:1px!important;left:0!important;transform:none!important;border:0!important}

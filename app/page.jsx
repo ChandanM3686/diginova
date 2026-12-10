@@ -14,7 +14,7 @@ export default function Home() {
         <div className="wrap hero">
           <div className="rv">
             <h1 id="h1"><span className="hero-glow">Your business website</span>, live in <span className="hl">3 days for ₹15,000</span></h1>
-            <p className="lede">We design, build and deploy an 8-page website with domain, SSL and SEO, then add AI chatbots that answer questions and voice agents that pick up your calls.</p>
+            <p className="lede">We design, build and deploy an 8-page website with SEO, then add AI chatbots that answer questions and voice agents that pick up your calls.</p>
             <div className="price-tag" aria-label="Offer price"><span className="now">₹15,000</span><s>₹25,000</s><span className="off">Save ₹10,000</span></div>
             <div className="row">
               <Link className="btn" href="/contact">Get your website</Link>
