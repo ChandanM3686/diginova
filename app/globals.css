@@ -1493,3 +1493,5 @@ header nav a,header .btn{white-space:nowrap!important}
 .plan-perks{list-style:none;padding:0;margin:6px 0 22px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .plan-perks li{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:10px 12px;color:#fff;font-size:15px;font-weight:500}
 @media(max-width:480px){.plan-perks{grid-template-columns:minmax(0,1fr)}}
+.hero{align-items:start!important}
+.hero>div:first-child{padding-top:clamp(8px,2vw,32px)}
