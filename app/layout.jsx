@@ -1,7 +1,8 @@
 import './globals.css';
-import { Plus_Jakarta_Sans, Inter } from 'next/font/google';
+import { Plus_Jakarta_Sans, Inter, Outfit } from 'next/font/google';
 const head = Plus_Jakarta_Sans({ subsets: ['latin'], variable: '--f-head', display: 'swap' });
 const body = Inter({ subsets: ['latin'], variable: '--f-body', display: 'swap' });
+const hero = Outfit({ subsets: ['latin'], weight: ['600','700','800'], variable: '--f-hero', display: 'swap' });
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import Fab from '@/components/Fab';
@@ -35,7 +36,7 @@ export const viewport = { themeColor: '#1240e0', width: 'device-width', initialS
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en-IN" className={`no-js ${head.variable} ${body.variable}`}>
+    <html lang="en-IN" className={`no-js ${head.variable} ${body.variable} ${hero.variable}`}>
       {SITE.gtm && <head><script dangerouslySetInnerHTML={{ __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${SITE.gtm}');` }} /></head>}
       <body>
         {SITE.gtm && <noscript><iframe src={'https://www.googletagmanager.com/ns.html?id=' + SITE.gtm} height="0" width="0" style={{ display: 'none', visibility: 'hidden' }} /></noscript>}
